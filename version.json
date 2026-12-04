@@ -1,7 +1,7 @@
-@{
-    versionName = "0.0.10"
-    versionCode = 5
-    apkUrl = "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk"
-    sha256 = (Get-FileHash ".\app\build\outputs\apk\release\app-release.apk" -Algorithm SHA256).Hash.ToLower()
-    changelog = "Update-Test"
-} | ConvertTo-Json | Set-Clipboard
+{
+  "versionName": "0.0.10",
+  "versionCode": 5,
+  "apkUrl": "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
+  "sha256": "9303bffdf8792fb674846db4ad3d95299a32650c62ec8261d1b248b94254c03c",
+  "changelog": "Update-Test"
+}
