@@ -1,7 +1,7 @@
-{
-  "versionName": "0.0.8",
-  "versionCode": 3,
-  "apkUrl": "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
-  "sha256": "ba105d061788bfd5b95c73fd5cceb4b9b36733affff4b869cfe3564213c9006c",
-  "changelog": "Aktuelle Testversion"
-}
+@{
+    versionName = "0.0.10"
+    versionCode = 5
+    apkUrl = "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk"
+    sha256 = (Get-FileHash ".\app\build\outputs\apk\release\app-release.apk" -Algorithm SHA256).Hash.ToLower()
+    changelog = "Update-Test"
+} | ConvertTo-Json | Set-Clipboard
