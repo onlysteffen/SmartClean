@@ -2,6 +2,6 @@
   "versionName": "0.0.12",
   "versionCode": 7,
   "apkUrl": "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
-  "sha256": "HIER DIE NEUE PRÜFSUMME",
-  "changelog": "Neues Design und Sprachausgabe"
+  "sha256": "2de3a4925d4231a4f9d65d8fdd0979852310b564a075c60434c5dc94a842e424",
+  "changelog": "Neues Design, Raumsymbole, deutsche Sprachausgabe und Wartungsmenue"
 }
