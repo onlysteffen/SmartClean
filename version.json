@@ -1,7 +1,7 @@
-{
-    "apkUrl":  "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
-    "changelog":  "Update-Test",
-    "sha256":  "69a1360900288f7eb5290b3e16026eb2eee6a9644d34ca06374bb0407a88e084",
-    "versionCode":  6,
-    "versionName":  "0.0.11"
-}
+@{
+    versionName = "0.0.12"
+    versionCode = 7
+    apkUrl = "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk"
+    sha256 = (Get-FileHash ".\app\build\outputs\apk\release\app-release.apk" -Algorithm SHA256).Hash.ToLower()
+    changelog = "Neues Design, Symbole, Sprachausgabe und Wartungsmenue"
+} | ConvertTo-Json | Set-Clipboard
