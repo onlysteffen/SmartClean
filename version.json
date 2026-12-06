@@ -1,7 +1,7 @@
 {
-  "versionName": "0.0.12",
-  "versionCode": 7,
-  "apkUrl": "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
-  "sha256": "2de3a4925d4231a4f9d65d8fdd0979852310b564a075c60434c5dc94a842e424",
-  "changelog": "Neues Design, Raumsymbole, deutsche Sprachausgabe und Wartungsmenue"
+    "apkUrl":  "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
+    "changelog":  "Wartungsanzeige, Reinigungsauswahl und maximale Saugkraft",
+    "sha256":  "39ded7311495836263c0218c83e45b896af2213d7a80d12c491a3bedea93b807",
+    "versionCode":  8,
+    "versionName":  "0.0.13"
 }
