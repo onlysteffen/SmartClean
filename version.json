@@ -1,7 +1,7 @@
 {
     "apkUrl":  "https://raw.githubusercontent.com/onlysteffen/SmartClean/main/app-release.apk",
     "changelog":  "Wartungsanzeige, Reinigungsauswahl und maximale Saugkraft",
-    "sha256":  "187DB8B7BD70CD15695014A07B9CC829BD37AD2BBDEE7BDED74BD1DBD2FB0173",
+    "sha256":  "898B5486524F17AEAE7ADF19303C10B8300ABB51E51B49D27C79710347775691",
     "versionCode":  12,
     "versionName":  "0.0.17"
 }
